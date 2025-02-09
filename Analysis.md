@@ -15,38 +15,32 @@ By having this wide range of individuals who are spread out all throughout the i
 ## Research The Problem
 ### Other Solutions That Are Similar
 By looking at other solutions that try and solve a similar problem to me I can identify their positives and negatives in order to help me build the best solution possible.
-Backstage (www.backstage.com)
+#### Backstage (www.backstage.com)
 Backstage describe themselves as “the #1 platform for the world’s best talent and creators”.
 They are a web application that offers a platform to post casting calls on. This then allows an actor to audition for this role with a self-tape.
 
 While this is a great solution to a very similar problem it does have a few disadvantages that I can build upon to try and make my solution more appealing.
 
-Pricing
+##### Pricing
 Backstage is not a free service and requires a monthly fee in order to use the service it provides. While this may not be a problem for some people for beginners this could provide a barrier to entry into the industry that I would look to remove in my final solution.
 
-Actor -> Caster
+##### Actor -> Caster
 Backstage relies on a system where the actor actively finds the casting call put out by the production company. This could cause smaller production companies to be easily looked over on a site such as backstage that has clients such as Netflix and Disney. My solution would try to oppose this by allowing the casting director to actively search through the signed up actors and be able to enquire directly to them about their role.
 
 However Backstage also has a wide range of features on their website that I can use as inspiration to allow me to create a working and helpful solution.
 
 One of these features is a filtering system that allows all the roles in the system to be filtered. By having a filter system it allows for quick and easy navigation of the system. This means that users would be more likely to return to use the system in the future.
 
-The filtering system on Backstage’s search
-
 Another positive feature of their system is their email notifications that signed up performers receive on a regular basis. These emails allow for users to be able to easily see what content is currently available on Backstage creating an easier experience for the end user.
-
-
-An example email sent by Backstage
 
 A final positive feature with Backstage’s solution is the talent’s dashboard. This is a web page that is part of their solution that allows a talent on the platform to quickly gather all the information they could possibly need about their profile all in one place.
 
-Backstage’s Talent Dashboard
-Actors Access (www.actorsaccess.com)
+#### Actors Access (www.actorsaccess.com)
 Another web application solution to my problem is a website called Actors Access. This is another service that offers a place for casting directors to submit a job and for an actor to then send in a self-tape for that job. Along with Backstage this solution is also not free and requires a monthly subscription fee to be able to access the full service. With these in mind this solution has the same problems for me that Backstage did.
-Pricing
+##### Pricing
 Yet again it not being a free solution is a massive downside for me and causes an unfair advantage to those trying to break into the industry with money over those who don’t have money.
 
-Actor -> Caster
+###### Actor -> Caster
 This is also a solution that uses the actor applying to a casting call model. This is the same model which Backstage uses and which I believe could cause some small producers to not get noticed by the right talent.
 ### Choosing The Right Framework For The Project
 In order to create my solution I intend to take inspiration from the other solutions that I have researched and create a web app. By doing this I allow for my users to access the product from any location just as long as they have an internet connection. This is a massive benefit for me over a traditional windows or mac application.
@@ -55,26 +49,25 @@ The next crucial step in the creation of a web application is deciding what fram
 
 “JavaScript Frameworks were created to make
 the work of web programmers smoother”
-React
+#### React
 React is a framework developed alongside Meta (formally Facebook, an American Technology and Social Media Company) that provides a UI development library to the base of javascript. This framework is well established after having been originally released in 2013 and is the building block for many other more modern frameworks.
 
 React is a great starting point for frameworks as by using this framework not much of the core programming changes as React has more of an effect on the user experience than the actual core logic behind the webpage.
 
-Where React fits in.
-Next.js
+#### Next.js
 Next.js is a more recent framework which launched in 2016. This framework is built on top of React and is aimed at allowing for more advanced websites. When using React, features of the website can only be rendered on the client. This means large and complicated features could be slow to load and very resource intensive on the system. Next.js adds the functionality to render the application on the server side. This allows for more complex programs without causing as much trouble for the user’s machine.
 Next.js is a very popular framework and is what a large portion of the modern web is built on with web apps such as Netflix, Tiktok & Uber etc. all using Next.js
-Expo
+#### Expo
 Expo is a relatively new framework which started development in 2017. Since starting as just another simple framework it has found its niche selling point which is offering the ability to seamlessly translate the code for a web application into a working mobile application build that can then be used on both android and IOS. Since its launch Expo has been used by several companies to build apps of all genres; an example of one of these companies is the ZOE COVID-19 Study App which helped diagnose and keep track of the COVID-19 pandemic for over 1 million users. Other examples include Pizza Hut, Cameo, PrettyLittleThing & Codecadamy.
 
 After comparing all the options I have for different frameworks to build my project on top of, I have decided to move forward with the Expo framework. While this is not a framework I have used before (unlike React and Next.js) I believe that the benefits Expo has with not only being a newer framework but also the capability to translate web code to a mobile app quickly will allow for easy future development if I choose to do so.
 ### Choosing A Development Environment
 Another important factor in the development of my project is the software I choose to use to develop it. Different IDEs (Integrated Development Environments) can have support for different things such as extensions, languages and debugging tools. That is why it is so important to choose the right IDE to develop in.
-PhpStorm
+#### PhpStorm
 Created by Jetbrains (a major IDE developer) PhpStorm is an IDE focused around PHP and developing for the web. With Jetbrains being the developers behind PhpStorm it inherits a robust set of tools ranging from debugging to building. This would allow me to have all the tools I would need to create the program I am trying to develop. However due to its complexity as an IDE it not only makes it harder to learn where all the essential features are it also can become a slow app to use very quickly due to its complex language support mechanisms.
-WebStorm
+#### WebStorm
 WebStorm is another IDE developed by Jetbrains. Unlike PhpStorm which focuses on PHP with a bit of web development WebStorm is an IDE which is entirely focused on enabling a developer to develop a web application as quickly and efficiently as possible. With being developed by Jetbrains Webstorm also gets access to all of the development tools that PhpStorm gets access to as well. This would speed up my development time considerably.
-Visual Studio Code
+#### Visual Studio Code
 Visual Studio Code is the most widely used development environment. This is due to its focus on supporting nearly all languages and being extremely lightweight in its design. VS Code also has a large range of extensions available to download in app that allow you to tailor the experience to your individual needs. However due to this focus on transferability VS Code does suffer from not being optimal for a single language. It is missing key tools such as inbuilt documentation and tab completes for the framework that I want to use. Having these features would speed up my development process as well as VS Code is known for slowing down when used to develop larger projects.
 
 After considering the different IDEs I have available for me to use I have decided to develop my project within Webstorm. Webstorm is a professional level IDE that will allow me to get the most out of my project no matter how large it gets. The tools that are built into its software will allow me to develop my project with ease and allow me to complete repetitive tasks much quicker.
@@ -87,15 +80,15 @@ Stakeholder 1
 Stakeholder 2
 Stakeholder 3
 
-Q: Is there a need for a new casting routine in the industry?
+Q: Is there a need for a new casting routine in the industry? \
 Yes. With the current way how casting is done it’s easy for talent with little to no experience to be overlooked and not found.
-The current casting system was designed without the internet in mind. With the creation of websites such as Backstage casting directors now receive significantly more applications for a role than with the traditional agent audition process.
-Q: What would your perfect casting routine look like?
-The ideal routine is where everyone can audition for a role and all be seen. This is not exactly possible just due to the time it would take to go through 1000s of self tapes (some of which won’t be relevant to the role).
-A system where you don’t require an agent to get a shot at a big role. With how the current system works it is extremely difficult to even land a shot at some of the top level auditions that are advertised.
-Q: If someone was to make a new online casting call and audition application what features would you want?
-I would like a central page where you can put key information about you and your career. Past shows, accents, training etc. (Further noted about location willing to work)
-It would be nice if there was a way that the system recommended casting calls you should go for based on characteristics or previous applications.
+The current casting system was designed without the internet in mind. With the creation of websites such as Backstage casting directors now receive significantly more applications for a role than with the traditional agent audition process. \
+Q: What would your perfect casting routine look like?\
+The ideal routine is where everyone can audition for a role and all be seen. This is not exactly possible just due to the time it would take to go through 1000s of self tapes (some of which won’t be relevant to the role).\
+A system where you don’t require an agent to get a shot at a big role. With how the current system works it is extremely difficult to even land a shot at some of the top level auditions that are advertised.\
+Q: If someone was to make a new online casting call and audition application what features would you want?\
+I would like a central page where you can put key information about you and your career. Past shows, accents, training etc. (Further noted about location willing to work)\
+It would be nice if there was a way that the system recommended casting calls you should go for based on characteristics or previous applications.\
 An option for casting directors to be able to search for people due to characteristics instead of just relying on audition submissions.
 
 ## The Proposed Solution
