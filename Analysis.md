@@ -31,6 +31,10 @@ However Backstage also has a wide range of features on their website that I can 
 
 One of these features is a filtering system that allows all the roles in the system to be filtered. By having a filter system it allows for quick and easy navigation of the system. This means that users would be more likely to return to use the system in the future.
 
+| ![Backstage Filter](https://raw.githubusercontent.com/Charlie-Ward/CastConnect/refs/heads/main/wiki/backstage_filter.png) | 
+|:-------------------------------------------------------------------------------------------------------------------------:| 
+|                                                          *Space*                                                          |
+
 Another positive feature of their system is their email notifications that signed up performers receive on a regular basis. These emails allow for users to be able to easily see what content is currently available on Backstage creating an easier experience for the end user.
 
 A final positive feature with Backstage’s solution is the talent’s dashboard. This is a web page that is part of their solution that allows a talent on the platform to quickly gather all the information they could possibly need about their profile all in one place.
@@ -40,7 +44,7 @@ Another web application solution to my problem is a website called Actors Access
 ##### Pricing
 Yet again it not being a free solution is a massive downside for me and causes an unfair advantage to those trying to break into the industry with money over those who don’t have money.
 
-###### Actor -> Caster
+##### Actor -> Caster
 This is also a solution that uses the actor applying to a casting call model. This is the same model which Backstage uses and which I believe could cause some small producers to not get noticed by the right talent.
 ### Choosing The Right Framework For The Project
 In order to create my solution I intend to take inspiration from the other solutions that I have researched and create a web app. By doing this I allow for my users to access the product from any location just as long as they have an internet connection. This is a massive benefit for me over a traditional windows or mac application.
