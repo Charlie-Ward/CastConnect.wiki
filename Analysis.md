@@ -33,11 +33,19 @@ One of these features is a filtering system that allows all the roles in the sys
 
 | ![Backstage Filter](https://raw.githubusercontent.com/Charlie-Ward/CastConnect/refs/heads/main/wiki/backstage_filter.png) | 
 |:-------------------------------------------------------------------------------------------------------------------------:| 
-|                                                          *Space*                                                          |
+|                                       *The Filtering System on Backstage's search*                                        |
 
 Another positive feature of their system is their email notifications that signed up performers receive on a regular basis. These emails allow for users to be able to easily see what content is currently available on Backstage creating an easier experience for the end user.
 
+| ![Backstage Filter](https://raw.githubusercontent.com/Charlie-Ward/CastConnect/refs/heads/main/wiki/email_example.png) | 
+|:----------------------------------------------------------------------------------------------------------------------:| 
+|                                          *An Example Email Sent By Backstage*                                          |
+
 A final positive feature with Backstage’s solution is the talent’s dashboard. This is a web page that is part of their solution that allows a talent on the platform to quickly gather all the information they could possibly need about their profile all in one place.
+
+| ![Backstage Filter](https://raw.githubusercontent.com/Charlie-Ward/CastConnect/refs/heads/main/wiki/backstage_talent_dashboard.png) | 
+|:-----------------------------------------------------------------------------------------------------------------------------------:| 
+|                                                   *Backstage's Talent Dashboard*                                                    |
 
 #### Actors Access (www.actorsaccess.com)
 Another web application solution to my problem is a website called Actors Access. This is another service that offers a place for casting directors to submit a job and for an actor to then send in a self-tape for that job. Along with Backstage this solution is also not free and requires a monthly subscription fee to be able to access the full service. With these in mind this solution has the same problems for me that Backstage did.
